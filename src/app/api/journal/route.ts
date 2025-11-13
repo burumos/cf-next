@@ -9,7 +9,6 @@ import { NextResponse } from "next/server";
 export async function GET() {
   const journalList = await getAllJournals();
 
-  // 💡 改善点: NextResponse.json() を使用
   return NextResponse.json(
     { data: { journalList } },
     { status: 200 } // statusはオプション

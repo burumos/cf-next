@@ -8,12 +8,10 @@ export async function saveJournal(text: string, id: number | null): Promise<Save
   const parsed = journalFormSchema.safeParse({ id, text });
 
   if (!parsed.success) {
-    console.error("saveDaily Error", parsed.error?.errors);
     return { message: "Fail save" } as SaveJournalState;
   }
 
   const data = parsed.data;
-  console.log('saveJournal data:' + JSON.stringify(data));
   if (data.id) {
     const entry: UpdateJournalEntry = { content: data.text };
     await updateJournal(data.id, entry);
