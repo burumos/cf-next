@@ -28,3 +28,8 @@ npx wrangler d1 execute cf-next --remote --command="SELECT * FROM journals"
 # sqlファイルを実行
 npx wrangler d1 execute cf-next --local --file=./schema.sql
 ```
+
+links
+- [Auth.js | Error](https://authjs.dev/guides/pages/error)
+- [Environment variables · Cloudflare Workers docs](https://developers.cloudflare.com/workers/configuration/environment-variables/)
+- [Getting started · Cloudflare D1 docs](https://developers.cloudflare.com/d1/get-started/)
